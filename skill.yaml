@@ -1,0 +1,8 @@
+name: long-task-agent
+description: 基于 Anthropic Long-Running Agent Harness 的双 agent 长任务管理模式。将复杂任务分解为 Initializer（架构师）和 Coding Agent（构建者）两个角色，支持跨 session 持久化执行。
+
+entry:
+  command: node
+  args:
+    - "{skill_path}/index.js"
+    - "{args}"
